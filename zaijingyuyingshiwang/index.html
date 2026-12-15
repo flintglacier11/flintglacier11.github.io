@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鲸鱼影视网_免费高清影视在线观看_热播剧集与电影片单</title>
+<meta name="description" content="鲸鱼影视网提供海量高清影视资源在线观看，涵盖热播剧集、院线电影、动漫综艺与经典片单，支持多端流畅播放与清晰分类检索。">
+<meta name="keywords" content="鲸鱼影视网,免费高清影视,在线观看,热播剧集,电影片单">
+<meta name="theme-color" content="#0b1533">
+<link rel="canonical" href="https://www.jingyuyingshi.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "鲸鱼影视网",
+  "url": "https://www.jingyuyingshi.example/",
+  "description": "鲸鱼影视网提供高清影视在线观看与片单推荐，覆盖剧集、电影、动漫、综艺等多元内容。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "鲸鱼影视网",
+    "logo": "https://www.jingyuyingshi.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1b4dff;
+  --brand-2:#00c2b2;
+  --brand-dark:#0b1533;
+  --brand-soft:#e8efff;
+  --ink:#131b2e;
+  --ink-2:#44506b;
+  --line:#dfe5f2;
+  --bg:#f4f7fd;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(13,27,64,.08);
+  --shadow-lg:0 20px 50px rgba(13,27,64,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(11,21,51,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  justify-content:space-between;
+  height:66px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  color:#fff;font-weight:800;font-size:1.16rem;letter-spacing:.5px;
+  flex:0 0 auto;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 6px 16px rgba(27,77,255,.4);
+}
+.logo-mark svg{width:20px;height:20px}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.25);
+  color:#fff;border-radius:10px;padding:.35rem .7rem;font-size:.9rem;
+}
+.nav-list{display:flex;align-items:center;gap:.15rem}
+.nav-list a{
+  color:rgba(255,255,255,.82);font-size:.94rem;
+  padding:.5rem .78rem;border-radius:9px;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:rgba(255,255,255,.12);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);
+  border-radius:999px;padding:.25rem .3rem .25rem .85rem;
+  flex:0 1 240px;
+}
+.search-box input{
+  background:transparent;border:0;color:#fff;min-width:0;width:100%;
+  font-size:.9rem;padding:.3rem 0;
+}
+.search-box input::placeholder{color:rgba(255,255,255,.55)}
+.search-box input:focus{outline:none}
+.search-box button{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;border:0;border-radius:999px;padding:.35rem .85rem;font-size:.85rem;white-space:nowrap;
+}
+.search-box button:hover{filter:brightness(1.08)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0b1533 0%,#152a63 55%,#0e3f63 100%);
+  color:#fff;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 15%,rgba(0,194,178,.28),transparent 55%),
+             radial-gradient(circle at 12% 85%,rgba(27,77,255,.35),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  border-radius:999px;padding:.3rem .9rem;font-size:.82rem;letter-spacing:.4px;
+  color:#cfe0ff;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.28;margin:1rem 0 .9rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(90deg,#7ea4ff,#5ff0e0);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:#c3d1ef;font-size:1rem;max-width:34rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:12px;padding:.78rem 1.5rem;font-size:.96rem;font-weight:600;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 12px 26px rgba(27,77,255,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(27,77,255,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-poster{
+  border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.4);
+  border:1px solid rgba(255,255,255,.14);transform:rotate(1.2deg);
+}
+.hero-poster img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-meta{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-meta div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-meta div span{font-size:.82rem;color:#9fb3d9}
+
+/* ---------- 通用 section ---------- */
+section{padding:3.6rem 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.8rem;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:0;letter-spacing:.4px}
+.section-head h2 span{color:var(--brand)}
+.section-head p{margin:.35rem 0 0;color:var(--ink-2);font-size:.94rem;max-width:44rem}
+
+/* ---------- 筛选标签 ---------- */
+.tags{display:flex;flex-wrap:wrap;gap:.55rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(27,77,255,.28)}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c3d1ff}
+.card-thumb{position:relative;overflow:hidden;background:#e9eefb}
+.card-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-score{
+  position:absolute;top:.7rem;right:.7rem;
+  background:rgba(11,21,51,.82);color:#ffd76a;font-size:.8rem;font-weight:700;
+  padding:.2rem .55rem;border-radius:8px;letter-spacing:.4px;
+}
+.card-tag{
+  position:absolute;bottom:.7rem;left:.7rem;
+  background:rgba(0,194,178,.9);color:#04231f;font-size:.74rem;font-weight:700;
+  padding:.18rem .55rem;border-radius:7px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.04rem;line-height:1.45}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:#6d7b95}
+.card-actions{display:flex;gap:.5rem;margin-top:.3rem;border-top:1px dashed var(--line);padding-top:.75rem}
+.mini-btn{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.3rem;
+  background:#f2f6ff;border:1px solid #dbe5ff;color:#22439c;
+  border-radius:9px;padding:.42rem .5rem;font-size:.82rem;transition:.2s;
+}
+.mini-btn:hover{background:#e4ecff}
+.mini-btn.liked{background:#ffe9ee;border-color:#ffc5d3;color:#d6285a}
+.mini-btn.saved{background:#e6fbf7;border-color:#a9efe4;color:#0b8f7f}
+.no-result{display:none;text-align:center;color:var(--ink-2);padding:2.5rem 1rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* ---------- 特色介绍 ---------- */
+.features{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.4rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .25s,border-color .25s;
+}
+.feature:hover{transform:translateY(-5px);border-color:#bcd0ff}
+.feature-ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8efff,#d8fbf6);color:var(--brand);margin-bottom:.9rem;
+}
+.feature-ico svg{width:24px;height:24px}
+.feature h3{margin:0 0 .45rem;font-size:1.05rem}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- 文章区 ---------- */
+.article-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:1.8rem;align-items:start}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.8rem;box-shadow:var(--shadow);
+}
+.article-card h3{margin:0 0 .8rem;font-size:1.14rem}
+.article-card h3:not(:first-child){margin-top:1.6rem}
+.article-card p{margin:0 0 .9rem;color:var(--ink-2);font-size:.95rem}
+.article-card ul.like-list{margin:.2rem 0 1rem;display:grid;gap:.5rem}
+.article-card ul.like-list li{
+  position:relative;padding-left:1.2rem;font-size:.93rem;color:var(--ink-2);
+}
+.article-card ul.like-list li::before{
+  content:"";position:absolute;left:0;top:.62rem;width:7px;height:7px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+.side-card{
+  background:linear-gradient(160deg,#0b1533,#17306d);color:#fff;
+  border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow-lg);
+}
+.side-card h3{margin:0 0 .8rem;font-size:1.06rem}
+.side-card p{color:#bccef2;font-size:.9rem;margin:0 0 1rem}
+.side-list{display:grid;gap:.7rem;margin-bottom:1.2rem}
+.side-list li{display:flex;gap:.7rem;align-items:center;font-size:.9rem;color:#dbe6ff}
+.side-num{
+  width:24px;height:24px;border-radius:8px;background:rgba(255,255,255,.14);
+  display:grid;place-items:center;font-size:.78rem;font-weight:700;color:#8ff3e6;flex:0 0 auto;
+}
+.side-card .btn{width:100%}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.85rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1.05rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.3rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.15rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* ---------- 数据条 ---------- */
+.stats{background:linear-gradient(120deg,#0b1533,#17306d);color:#fff;border-radius:22px;padding:2.4rem 2rem;box-shadow:var(--shadow-lg)}
+.stats-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));text-align:center}
+.stats-grid strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#8ff3e6}
+.stats-grid span{font-size:.86rem;color:#b7c8eb}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#070f26;color:#a9b9da;padding:3rem 0 1.8rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem;letter-spacing:.4px}
+.site-footer p{font-size:.88rem;line-height:1.8;margin:0 0 .9rem;max-width:26rem}
+.site-footer li{margin-bottom:.55rem;font-size:.88rem}
+.site-footer a:hover{color:#8ff3e6}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#7f90b3}
+
+/* ---------- 悬浮工具 ---------- */
+.fab{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+  background:#fff;color:var(--brand);box-shadow:var(--shadow);
+  display:grid;place-items:center;transition:transform .2s,opacity .2s;
+}
+.fab button:hover{transform:translateY(-3px)}
+.fab button svg{width:20px;height:20px}
+#toTop{opacity:0;pointer-events:none}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* ---------- Toast ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:rgba(11,21,51,.95);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);z-index:90;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-poster{transform:none;max-width:600px}
+  .article-layout{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .nav-list{
+    position:absolute;left:0;right:0;top:66px;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#0b1533;border-bottom:1px solid rgba(255,255,255,.1);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-list.open{max-height:420px;padding:.5rem 0}
+  .nav-list a{border-radius:0;padding:.85rem 1.4rem;border-top:1px solid rgba(255,255,255,.06)}
+  .search-box{flex:1 1 auto;order:3;display:none}
+  .search-box.mobile-open{display:flex;position:absolute;top:66px;left:0;right:0;border-radius:0;padding:.6rem 1rem;background:#0b1533}
+  .header-inner{position:relative}
+  .hero{padding:3rem 0 3.4rem}
+  .hero-meta{gap:1.1rem}
+  section{padding:2.8rem 0}
+  .article-card{padding:1.3rem}
+  .stats{padding:1.9rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%}
+  .section-head{align-items:flex-start}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="鲸鱼影视网首页">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c3-5 8-6 11-3 2-2 5-3 8-2-3 2-4 5-4 5s1 3 4 5c-3 1-6 0-8-2"/><circle cx="7" cy="11" r="1.2" fill="currentColor" stroke="none"/></svg>
+      </span>
+      鲸鱼影视网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">影视库</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+      <input type="search" id="searchInput" placeholder="搜索剧名 / 类型 / 地区" aria-label="站内搜索">
+      <button type="button" id="searchBtn">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">鲸鱼影视网 · 高清影视在线观看平台</span>
+        <h1 id="heroTitle">在<em>鲸鱼影视网</em>，找到今晚想看的那一部</h1>
+        <p>鲸鱼影视网汇集热播剧集、院线电影、动漫新番与口碑综艺，提供清晰的分类导航、精准的片单推荐和流畅的在线观看体验。无论是都市情感剧、悬疑探案片，还是治愈系动画，都能在这里快速定位，节省翻找时间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览影视库</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>12,000+</strong><span>收录影视条目</span></div>
+          <div><strong>38</strong><span>细分内容频道</span></div>
+          <div><strong>4.8分</strong><span>用户综合口碑</span></div>
+        </div>
+      </div>
+      <div class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="鲸鱼影视网首页推荐：影院银幕前的观影场景" loading="eager" width="900" height="562">
+      </div>
+    </div>
+  </section>
+
+  <!-- 影视库 -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="libTitle">鲸鱼影视网<span>精选影视库</span></h2>
+          <p>按下方的类型标签筛选内容，或在上方搜索框输入片名、题材、地区关键词，页面会即时给出匹配结果。</p>
+        </div>
+      </div>
+
+      <div class="tags" id="tagBar" role="tablist" aria-label="影视类型筛选">
+        <button class="tag active" data-cat="全部" role="tab" aria-selected="true">全部</button>
+        <button class="tag" data-cat="剧集" role="tab" aria-selected="false">热播剧集</button>
+        <button class="tag" data-cat="电影" role="tab" aria-selected="false">院线电影</button>
+        <button class="tag" data-cat="动漫" role="tab" aria-selected="false">动漫新番</button>
+        <button class="tag" data-cat="综艺" role="tab" aria-selected="false">口碑综艺</button>
+      </div>
+
+      <div class="grid" id="cardGrid" style="margin-top:1.6rem">
+
+        <article class="card" data-cat="剧集" data-title="长夜微光 都市悬疑">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=80" alt="热播剧集《长夜微光》的都市夜景剧照" loading="lazy" width="640" height="400">
+            <span class="card-score">9.1</span>
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜微光</h3>
+            <p>都市悬疑题材，以十二个夜晚串联起一桩旧案，节奏紧凑，适合喜欢推理叙事的观众。</p>
+            <div class="card-foot"><span>悬疑 / 32集</span><span>2026 秋季</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">点赞 <span class="like-num">286</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-title="山海之间 现实题材">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=80" alt="院线电影《山海之间》的海边公路电影画面" loading="lazy" width="640" height="400">
+            <span class="card-score">8.7</span>
+            <span class="card-tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>公路现实题材，讲述两代人沿海岸线出发的旅程，画面开阔，情绪细腻。</p>
+            <div class="card-foot"><span>剧情 / 118分钟</span><span>2026 冬季</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">点赞 <span class="like-num">412</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动漫" data-title="星轨信箱 治愈动画">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=640&q=80" alt="动漫新番《星轨信箱》的星空动画场景" loading="lazy" width="640" height="400">
+            <span class="card-score">9.3</span>
+            <span class="card-tag">动漫</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨信箱</h3>
+            <p>治愈系动画新番，以一座海边邮局为舞台，每集一封跨越时间的来信。</p>
+            <div class="card-foot"><span>治愈 / 24话</span><span>2026 秋季</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">点赞 <span class="like-num">538</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺" data-title="城市场景 纪录综艺">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=640&q=80" alt="口碑综艺《城市场景》的导演取景工作画面" loading="lazy" width="640" height="400">
+            <span class="card-score">8.9</span>
+            <span class="card-tag">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>城市场景</h3>
+            <p>纪录式人物综艺，跟随六位嘉宾走进不同城市的真实生活现场，朴素而有力量。</p>
+            <div class="card-foot"><span>纪实 / 12期</span><span>2026 冬季</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">点赞 <span class="like-num">197</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="第七层楼 职场现实">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=640&q=80" alt="职场剧集《第七层楼》的写字楼走廊场景" loading="lazy" width="640" height="400">
+            <span class="card-score">8.5</span>
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>第七层楼</h3>
+            <p>以写字楼第七层为切口的职场群像，谈升迁、谈选择，也谈如何与自己和解。</p>
+            <div class="card-foot"><span>职场 / 30集</span><span>2026 夏季</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">点赞 <span class="like-num">356</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-title="无风港湾 犯罪片">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=80" alt="犯罪电影《无风港湾》的电影放映机画面" loading="lazy" width="640" height="400">
+            <span class="card-score">8.3</span>
+            <span class="card-tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>无风港湾</h3>
+            <p>港口小城的罪案故事，线索密而不乱，结尾反转干脆利落。</p>
+            <div class="card-foot"><span>犯罪 / 126分钟</span><span>2026 秋季</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">点赞 <span class="like-num">244</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的影视条目，试试更换关键词或切换到「全部」标签。</p>
+    </div>
+  </section>
+
+  <!-- 平台优势 -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="featTitle">为什么选择<span>鲸鱼影视网</span></h2>
+          <p>好的影视平台不只是内容多，更要让人找得到、看得顺、用得久。鲸鱼影视网在检索、播放与信息组织上做了持续优化。</p>
+        </div>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>
+          </div>
+          <h3>分类检索更精准</h3>
+          <p>按类型、年份、地区、口碑多维度筛选，输入片名关键词即可定位到对应条目，减少无效翻页。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2.5"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3>多端一致播放体验</h3>
+          <p>手机、平板与桌面端自适应显示，清晰度可手动切换，弱网环境自动降低码率保证不断片。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.7 6.3.9-4.6 4.4 1.1 6.2L12 17.3 6.5 20.2l1.1-6.2L3 9.6l6.3-.9z"/></svg>
+          </div>
+          <h3>人工整理的口碑片单</h3>
+          <p>编辑团队每周更新主题片单，从悬疑专线到治愈系动画，帮助观众在有限时间里选到合适的作品。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.4-7 10-7 10z"/></svg>
+          </div>
+          <h3>轻量页面不打扰观影</h3>
+          <p>页面结构精简，广告位克制，首屏加载迅速，让打开平台的第一秒就直接进入内容本身。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="guideTitle">鲸鱼影视网<span>观影指南</span></h2>
+          <p>一份关于如何使用平台、如何挑选片单、以及如何在不同设备上获得更好观看体验的实用说明。</p>
+        </div>
+      </div>
+
+      <div class="article-layout">
+        <div class="article-card">
+          <h3>一、先想清楚「今晚看什么」</h3>
+          <p>很多人打开影视网站后陷入滑动循环，半小时过去仍没开始播放。鲸鱼影视网的做法是把选择过程压缩成三步：先确定时长，再看类型标签，最后参考口碑评分。如果只有一小时，优先考虑单集剧集或短片合集；如果有整块时间，则适合挑一部电影或两三集连续剧。平台在每条内容卡片上都标注了类型与集数、时长信息，避免点进去才发现不合适。</p>
+
+          <h3>二、用搜索代替翻页</h3>
+          <p>已经知道片名的观众，可以直接在上方搜索框输入关键词，系统会实时匹配标题与题材信息。如果不确定具体名字，输入题材词同样有效，例如输入「悬疑」「职场」「治愈」，就能得到一批风格接近的备选内容。标签筛选与搜索可以同时使用，先圈定大类型，再用关键词收窄，效率会明显提高。</p>
+
+          <h3>三、关注片单的更新节奏</h3>
+          <p>鲸鱼影视网的编辑片单通常在每周固定时段更新，主题围绕近期观众讨论度较高的题材展开。秋冬季节偏重悬疑与现实题材，节假日前后则会补充适合多人一起观看的轻松内容。关注片单比刷热门榜单更容易找到合自己口味的作品，因为片单本身已经做过一轮筛选和排序。</p>
+
+          <h3>四、播放体验的几个细节</h3>
+          <ul class="like-list">
+            <li>网络较弱时，先让缓冲进度领先十秒左右再继续观看，可显著降低中途卡顿。</li>
+            <li>横屏模式下画质选择更直观，手机端建议直接切换为自动清晰度。</li>
+            <li>追剧时可使用收藏功能标记正在看的条目，后续在收藏列表中统一找回。</li>
+            <li>公共网络环境下，适当降低清晰度能减少流量消耗并保持播放连续性。</li>
+          </ul>
+
+          <h3>五、关于内容偏好的建议</h3>
+          <p>影视内容没有统一标准，评分只是参考。真正影响观看体验的往往是个人当时的状态：疲惫时看节奏舒缓的治愈系动画更容易投入，情绪活跃时则更适合强情节的悬疑剧集。鲸鱼影视网在内容描述中保留了题材、节奏和情绪倾向的简要说明，目的是让观众在下决定之前就能大致预判观看感受。</p>
+        </div>
+
+        <aside class="side-card" aria-labelledby="rankTitle">
+          <h3 id="rankTitle">本周热门排行</h3>
+          <p>根据站内播放完成度与收藏热度综合排序，每周更新一次。</p>
+          <ul class="side-list">
+            <li><span class="side-num">1</span>星轨信箱 · 治愈动画</li>
+            <li><span class="side-num">2</span>长夜微光 · 都市悬疑</li>
+            <li><span class="side-num">3</span>山海之间 · 现实题材电影</li>
+            <li><span class="side-num">4</span>城市场景 · 纪录综艺</li>
+            <li><span class="side-num">5</span>第七层楼 · 职场群像</li>
+          </ul>
+          <a class="btn btn-primary" href="#library">回到影视库</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section aria-label="平台数据">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stats-grid">
+          <div><strong>12,000+</strong><span>收录影视条目</span></div>
+          <div><strong>38</strong><span>细分内容频道</span></div>
+          <div><strong>260万</strong><span>月度活跃观众</span></div>
+          <div><strong>99.2%</strong><span>播放稳定率</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="faqTitle">常见问题<span>解答</span></h2>
+          <p>以下是用户在使用鲸鱼影视网时最常提出的问题，点击即可展开查看说明。</p>
+        </div>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">鲸鱼影视网的内容分类是如何组织的？</button>
+          <div class="faq-a"><p>平台按照剧集、电影、动漫、综艺四大内容方向建立一级分类，其下再按悬疑、现实、职场、治愈、纪录等题材细分。这样既保留了清楚的层级，也方便观众用标签快速筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索找不到内容怎么办？</button>
+          <div class="faq-a"><p>建议缩短关键词，只输入片名中的两到三个字，或改用题材词搜索。同时记得把类型标签切回「全部」，避免结果被当前筛选条件过滤掉。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞有什么用？</button>
+          <div class="faq-a"><p>收藏用于标记正在追看或计划观看的条目，便于后续统一找回；点赞会参与站内热度计算，帮助更多观众发现值得看的内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上观看画面偏小如何调整？</button>
+          <div class="faq-a"><p>将设备旋转至横屏即可获得更好的观看比例，同时可在播放器内手动选择清晰度。页面本身采用流式布局，播放器会随屏幕宽度自动缩放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次？</button>
+          <div class="faq-a"><p>主题片单通常每周更新一次，遇到重要档期或热门作品集中上线时会追加更新，具体以影视库页面的最新条目为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="contact" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="aboutTitle">关于<span>鲸鱼影视网</span></h2>
+          <p>我们相信，一个影视平台的价值在于让好内容更容易被看见，而不是把观众困在无穷无尽的列表里。</p>
+        </div>
+      </div>
+      <div class="article-card">
+        <h3>平台定位</h3>
+        <p>鲸鱼影视网是一个面向中文观众的影视内容聚合与推荐平台，围绕在线观看这一核心场景，提供分类检索、片单推荐、口碑评分与播放体验优化等能力。我们关注的不只是内容数量，更在意内容与观众之间的匹配效率。</p>
+        <h3>内容原则</h3>
+        <p>平台内容描述保持客观简洁，注重题材、节奏与观看体验的真实呈现。编辑团队在整理片单时，会结合作品的叙事结构、制作水准与观众反馈综合判断，并尽可能避免夸大表述。</p>
+        <h3>持续优化方向</h3>
+        <p>接下来，鲸鱼影视网将继续完善检索算法与标签体系，提升移动端加载速度，并扩充治愈系动画与纪录类内容的收录比例。我们也欢迎观众通过站内反馈入口提出建议，帮助我们做得更贴合实际需求。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>鲸鱼影视网</h4>
+      <p>鲸鱼影视网专注提供高清影视在线观看与片单推荐，覆盖热播剧集、院线电影、动漫新番与口碑综艺，帮助观众在更短时间内找到合适的内容。</p>
+      <p>关键词：鲸鱼影视网、免费高清影视、热播剧集、电影片单</p>
+    </div>
+    <div>
+      <h4>内容频道</h4>
+      <ul>
+        <li><a href="#library">热播剧集</a></li>
+        <li><a href="#library">院线电影</a></li>
+        <li><a href="#library">动漫新番</a></li>
+        <li><a href="#library">口碑综艺</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>使用帮助</h4>
+      <ul>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#top">回到首页</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系我们</h4>
+      <ul>
+        <li>内容反馈：service@jingyuyingshi.example</li>
+        <li>合作咨询：partner@jingyuyingshi.example</li>
+        <li>服务时间：每日 09:00 - 21:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 鲸鱼影视网 保留所有权利</span>
+    <span>页面内容仅供浏览参考</span>
+  </div>
+</footer>
+
+<div class="fab">
+  <button type="button" id="copyBtn" aria-label="复制页面链接" title="复制链接">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 012-2h10"/></svg>
+  </button>
+  <button type="button" id="toTop" aria-label="回到顶部" title="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var doc = document;
+
+  /* Toast */
+  var toast = doc.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = doc.getElementById('navToggle'),
+      navList = doc.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = doc.getElementById('searchInput'),
+      searchBtn = doc.getElementById('searchBtn'),
+      cards = Array.prototype.slice.call(doc.querySelectorAll('#cardGrid .card')),
+      noResult = doc.getElementById('noResult'),
+      tags = Array.prototype.slice.call(doc.querySelectorAll('#tagBar .tag')),
+      currentCat = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var catOk = (currentCat === '全部') || (cat === currentCat);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      noResult.style.display = 'block';
+    }else{
+      noResult.style.display = 'none';
+    }
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tag.classList.add('active');
+      tag.setAttribute('aria-selected','true');
+      currentCat = tag.getAttribute('data-cat');
+      applyFilter();
+      if(searchInput.value.trim()){
+        showToast('已筛选「' + currentCat + '」并保留搜索关键词');
+      }
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if(kw){
+      showToast('正在搜索：' + kw);
+    }else{
+      showToast('请输入片名或题材关键词');
+    }
+  });
+
+  /* 点赞 */
+  doc.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('感谢你的点赞，已计入热度');
+      }
+    });
+  });
+
+  /* 收藏 */
+  doc.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，稍后可在收藏列表查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  doc.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = doc.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(url){
+    var ta = doc.createElement('textarea');
+    ta.value = url;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    doc.body.appendChild(ta);
+    ta.select();
+    try{
+      doc.execCommand('copy');
+      showToast('链接已复制到剪贴板');
+    }catch(e){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    doc.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = doc.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 400){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
